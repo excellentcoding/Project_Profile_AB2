@@ -45,6 +45,30 @@ async function loadProfile() {
   }
 }
 
+const topbar = document.querySelector('.topbar');
+const navToggle = document.querySelector('[data-nav-toggle]');
+
+function closeNavigation() {
+  topbar.classList.remove('nav-open');
+  navToggle.setAttribute('aria-expanded', 'false');
+  navToggle.setAttribute('aria-label', 'Buka navigasi');
+}
+
+navToggle.addEventListener('click', () => {
+  const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+  topbar.classList.toggle('nav-open', !isExpanded);
+  navToggle.setAttribute('aria-expanded', String(!isExpanded));
+  navToggle.setAttribute('aria-label', isExpanded ? 'Buka navigasi' : 'Tutup navigasi');
+});
+
+document.querySelectorAll('.main-nav a').forEach((link) => {
+  link.addEventListener('click', closeNavigation);
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') closeNavigation();
+});
+
 const newsList = document.querySelector('[data-news-list]');
 const loginForm = document.querySelector('[data-login-form]');
 const editorDashboard = document.querySelector('[data-editor-dashboard]');

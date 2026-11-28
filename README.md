@@ -34,3 +34,4 @@ Alamat dan email yang dicantumkan adalah milik yayasan berdasarkan data Verval K
 ## Referensi tata letak
 
 - [Profil Kami — Al Bayan Islamic School](https://albayan.sch.id/profil-kami/) menjadi referensi struktur halaman profil sekolah. Konten yang ditampilkan tetap bersumber dari kanal SMA Quran Albadar 2 dan sumber resmi di atas.
+- [SMKN 2 Kota Serang](https://smkn2serang.sch.id/) menjadi referensi navigasi, ringkasan identitas, berita/kegiatan, dan ajakan ke kanal resmi. Program keahlian, statistik, staf, prestasi, fasilitas, dan testimoni sekolah tersebut tidak disalin karena data SMA Quran Albadar 2 belum tersedia untuk diverifikasi.
