@@ -1,0 +1,9 @@
+{
+  "name": "sma-quran-albadar-2-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API profil SMA Quran Albadar 2",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
